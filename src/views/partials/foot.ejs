@@ -5,7 +5,7 @@
       <% if (links.length) { %>
         <ul class="mb-5 flex justify-center gap-2" aria-label="Elsewhere">
           <% links.forEach((l) => { %>
-            <li><a class="grid size-9 place-items-center rounded-full hover:bg-wash hover:text-ink" href="<%= l.href %>" rel="me noopener" aria-label="<%= l.label %>" title="<%= l.label %>"><%- l.icon %></a></li>
+            <li><a class="grid size-9 place-items-center rounded-full hover:bg-wash hover:text-ink" href="<%= l.href %>" target="_blank" rel="me noopener" aria-label="<%= l.label %> (opens in a new tab)" title="<%= l.label %>"><%- l.icon %></a></li>
           <% }) %>
         </ul>
       <% } %>
